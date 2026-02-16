@@ -11,7 +11,6 @@ This wiki documents how to set up, run, and maintain the MailWizz stack in both 
 - [Infrastructure Setup](Infra-Setup)
 - [Development Environment](Dev-Environment)
 - [Commit Guidelines](Commit-Guidelines)
-- [Next Steps Checklist](Next-Steps-Checklist)
 
 ---
 
