@@ -1,3 +1,4 @@
+
 # Welcome to the MailWizz self-hosted infrastructure wiki!  
 
 This wiki documents how to set up, run, and maintain the MailWizz stack in both development and production environments.  
