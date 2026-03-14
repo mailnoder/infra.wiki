@@ -1,5 +1,3 @@
-# Commit Guidelines
-
 We use **Conventional Commits** for clean history.
 
 ## Format
